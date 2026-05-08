@@ -7,3 +7,4 @@ login style
 login style  
 cadastro screen 
 cadastro validatition 
+cadastro style 
